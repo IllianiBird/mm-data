@@ -24,7 +24,7 @@ Name=Fist and Dragon
 Description=Massive Metal Mayham
 BoardWidth=8
 BoardHeight=7
-Maps=Map Set 6/16x17 Box Canyon,Map Set 5/16x17 Moonscape 2,Map Set 5/16x17 Deep Canyon 1,Map Set 5/16x17 Deep Canyon 2,Map Set 2/16x17 City Ruins,Map Set 5/16x17 Large Mountain 1,Map Set 4/16x17 Large Lakes 1,Map Set 2/16x17 CityTech,Map Set 2/16x17 Desert Hills,rotate:Map Set 4/16x17 River Delta 2,Map Set 5/16x17 Large Mountain 1,Map Set 2/16x17 Mountain Lake,rotate:Map Set 5/16x17 Large Mountain 1,rotate:Map Set 2/16x17 BattleTech,Map Set 5/16x17 Open Terrain 2,rotate:Map Set 3/16x17 Desert Sinkhole 1,Map Set 3/16x17 Desert Mountain 2,Map Set 5/16x17 Large Mountain 2,Map Set 3/16x17 Desert Mountain 1,rotate:Map Set 3/16x17 Rolling Hills 2,Map Set 5/16x17 Open Terrain 1,Map Set 3/16x17 Desert Sinkhole 2,rotate:Map Set 3/16x17 Desert Mountain 1,rotate:Map Set 4/16x17 Heavy Forest 2,Map Set 4/16x17 City Street Grid-Park 1,Map Set 3/16x17 City Hills Residential 1,Map Set 3/16x17 Rolling Hills 1,Map Set 6/16x17 Woodland,Map Set 5/16x17 Large Mountain 1,rotate:Map Set 4/16x17 Large Lakes 2,Map Set 4/16x17 Heavy Forest 1,Map Set 3/16x17 Rolling Hills 1,Map Set 2/16x17 BattleTech,rotate:Map Set 4/16x17 Heavy Forest 1,rotate:Map Set 3/16x17 Desert Sinkhole 2,Map Set 5/16x17 Large Mountain 2,Map Set 4/16x17 Large Lakes 2,Map Set 6/16x17 Wide River,rotate:Map Set 2/16x17 Scattered Woods,Map Set 3/16x17 Rolling Hills 2,Map Set 3/16x17 Desert Sinkhole 1,Map Set 5/16x17 Moonscape 1,Map Set 6/16x17 BattleForce 2,Map Set 2/16x17 Scattered Woods,Map Set 4/16x17 River Delta 2,Map Set 2/16x17 Lake Area,Map Set 6/16x17 Woodland,rotate:Map Set 3/16x17 City Hills Residential 1,rotate:Map Set 4/16x17 City Street Grid-Park 2,Map Set 3/16x17 City Hills Residential 2,Map Set 2/16x17 River Valley,rotate:Map Set 4/16x17 River Delta 1,Map Set 4/16x17 Large Lakes 1,Map Set 4/16x17 Heavy Forest 2,rotate:Map Set 5/16x17 Large Mountain 2,rotate:Map Set 5/16x17 Large Mountain 2
+Maps=Map Pack Savannahs/16x17 Box Canyon (Savannah),Map Set 5/16x17 Moonscape 2,Map Set 5/16x17 Deep Canyon 1,Map Set 5/16x17 Deep Canyon 2,Map Set 2/16x17 City Ruins,Map Set 5/16x17 Large Mountain 1,Map Set 4/16x17 Large Lakes 1,Map Set 2/16x17 CityTech,Map Set 2/16x17 Desert Hills,rotate:Map Set 4/16x17 River Delta 2,Map Set 5/16x17 Large Mountain 1,Map Set 2/16x17 Mountain Lake,rotate:Map Set 5/16x17 Large Mountain 1,rotate:Map Set 2/16x17 BattleTech,Map Set 5/16x17 Open Terrain 2,rotate:Map Set 3/16x17 Desert Sinkhole 1,Map Set 3/16x17 Desert Mountain 2,Map Set 5/16x17 Large Mountain 2,Map Set 3/16x17 Desert Mountain 1,rotate:Map Set 3/16x17 Rolling Hills 2,Map Set 5/16x17 Open Terrain 1,Map Set 3/16x17 Desert Sinkhole 2,rotate:Map Set 3/16x17 Desert Mountain 1,rotate:Map Set 4/16x17 Heavy Forest 2,Map Set 4/16x17 City Street Grid-Park 1,Map Set 3/16x17 City Hills Residential 1,Map Set 3/16x17 Rolling Hills 1,Map Set 6/16x17 Woodland,Map Set 5/16x17 Large Mountain 1,rotate:Map Set 4/16x17 Large Lakes 2,Map Set 4/16x17 Heavy Forest 1,Map Set 3/16x17 Rolling Hills 1,Map Set 2/16x17 BattleTech,rotate:Map Set 4/16x17 Heavy Forest 1,rotate:Map Set 3/16x17 Desert Sinkhole 2,Map Set 5/16x17 Large Mountain 2,Map Set 4/16x17 Large Lakes 2,Map Set 6/16x17 Wide River,rotate:Map Set 2/16x17 Scattered Woods,Map Set 3/16x17 Rolling Hills 2,Map Set 3/16x17 Desert Sinkhole 1,Map Set 5/16x17 Moonscape 1,Map Set 6/16x17 BattleForce 2,Map Set 2/16x17 Scattered Woods,Map Set 4/16x17 River Delta 2,Map Set 2/16x17 Lake Area,Map Set 6/16x17 Woodland,rotate:Map Set 3/16x17 City Hills Residential 1,rotate:Map Set 4/16x17 City Street Grid-Park 2,Map Set 3/16x17 City Hills Residential 2,Map Set 2/16x17 River Valley,rotate:Map Set 4/16x17 River Delta 1,Map Set 4/16x17 Large Lakes 1,Map Set 4/16x17 Heavy Forest 2,rotate:Map Set 5/16x17 Large Mountain 2,rotate:Map Set 5/16x17 Large Mountain 2
 Factions=Steiner,Kurita
 Location_Steiner=Any
 Location_Kurita=Any
@@ -36,7 +36,7 @@ Unit_Steiner_4=Atlas AS7-D,Christopher (BlameTheName) Conley Z4,5,6
 # Steiner, X-ray Company, Rear Guard
 Unit_Steiner_5=Von Luckner Heavy Tank VNL-K65N,Van Von Hunter X1,3,2
 Unit_Steiner_6=Demolisher Heavy Tank (Standard Mk. I),Veteran X2,2,5
-Unit_Steiner_7=Sturmfeur Heavy Tank (Standard),Regular X3,3,6
+Unit_Steiner_7=SturmFeur Heavy Tank,Regular X3,3,6
 Unit_Steiner_8=LRM Carrier (Standard),Regular X4,3,6
 Unit_Steiner_9=Ontos Heavy Tank (Standard),Veteran X5,3,5
 Unit_Steiner_10=SRM Carrier (Standard),Regular X6,4,6
@@ -44,7 +44,7 @@ Unit_Steiner_11=LRM Carrier (Standard),Green X7,4,6
 Unit_Steiner_12=Von Luckner Heavy Tank VNL-K65N,Green X8,5,6
 Unit_Steiner_13=Von Luckner Heavy Tank VNL-K65N,Regular X9,3,4
 Unit_Steiner_14=Demolisher Heavy Tank (Standard Mk. I),Regular X10,3,6
-Unit_Steiner_15=Sturmfeur Heavy Tank (Standard),Regular X11,4,4
+Unit_Steiner_15=SturmFeur Heavy Tank,Regular X11,4,4
 Unit_Steiner_16=LRM Carrier (Standard),Regular X12,4,4
 # Steiner, Yankee Company, Rear Guard
 Unit_Steiner_17=Pike Support Vehicle (Standard),Regular Y1,3,5

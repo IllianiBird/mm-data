@@ -21,7 +21,7 @@ Description=The Wolves have come looking for a fair fight. Beasts don't deserve 
 
 BoardWidth=1
 BoardHeight=1
-Maps= unofficial/Kajis/16x17 RiverAmbush
+Maps= unofficial/Kajis/16x17 River Ambush
 
 Factions=Drakons,Wolves
 Location_Drakons=S
